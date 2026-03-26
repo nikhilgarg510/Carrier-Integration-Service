@@ -1,0 +1,6 @@
+{
+  "access_token": "test-access-token-abc123",
+  "token_type": "Bearer",
+  "issued_at": "1700000000000",
+  "expires_in": "14399"
+}

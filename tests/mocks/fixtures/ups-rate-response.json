@@ -1,0 +1,55 @@
+{
+  "RateResponse": {
+    "Response": {
+      "ResponseStatus": {
+        "Code": "1",
+        "Description": "Success"
+      },
+      "Alert": [
+        {
+          "Code": "110971",
+          "Description": "Your invoice may vary from the displayed reference rates"
+        }
+      ],
+      "TransactionReference": {
+        "CustomerContext": "cybership-rate-request",
+        "TransactionIdentifier": "xwsspta11bl6GskNQPcV4b"
+      }
+    },
+    "RatedShipment": {
+      "Service": {
+        "Code": "03",
+        "Description": ""
+      },
+      "BillingWeight": {
+        "UnitOfMeasurement": {
+          "Code": "LBS",
+          "Description": "Pounds"
+        },
+        "Weight": "7.0"
+      },
+      "TransportationCharges": {
+        "CurrencyCode": "USD",
+        "MonetaryValue": "15.54"
+      },
+      "ServiceOptionsCharges": {
+        "CurrencyCode": "USD",
+        "MonetaryValue": "0.00"
+      },
+      "TotalCharges": {
+        "CurrencyCode": "USD",
+        "MonetaryValue": "15.54"
+      },
+      "RatedShipmentAlert": [
+        {
+          "Code": "110971",
+          "Description": "Your invoice may vary from the displayed reference rates"
+        },
+        {
+          "Code": "111531",
+          "Description": "No user level discount applied for this shipment."
+        }
+      ]
+    }
+  }
+}
